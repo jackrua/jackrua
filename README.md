@@ -1,4 +1,6 @@
-## Hi there 👋
+# About me
+
+Machine learning engineer @ FinecoBank, Pythonista and open source contributor 
 
 <!--
 **jackrua/jackrua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
